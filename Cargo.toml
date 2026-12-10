@@ -9,7 +9,7 @@ anyhow = "1.0.104"
 chrono = "0.4.45"
 directories = "6.0.0"
 eframe = "0.36.1"
-egui = "0.36"
+egui = "0.38"
 egui_extras = "0.36.1"
 hostsfile = "2.0.0"
 ksni = { version = "0.3.6", features = ["tokio"] }
